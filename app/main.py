@@ -33,7 +33,7 @@ def patched_async_client(*args, **kwargs):
 httpx.Client = patched_client
 httpx.AsyncClient = patched_async_client
 
-app = FastAPI(title="LC Agentic API (Local)")
+app = FastAPI(title="LC Agentic API Non Auth")
 
 # -----------------------------------
 # Set global HTTPX client (SSL OFF)
